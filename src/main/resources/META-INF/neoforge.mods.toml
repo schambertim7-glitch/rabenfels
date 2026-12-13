@@ -1,0 +1,26 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "rabenfels"
+version = "1.0.0"
+displayName = "Rabenfels - Die Flut der Vergessenen"
+authors = "Rabenfels"
+description = '''
+Riesige, animierte 3D-Tsunamis in vier Groessen mit Zufallsraedern, Regen-, Trockenheits- und Bergbau-Boni. Die Wellen bestehen nur aus einem Mesh, es werden keine Wasserbloecke platziert.
+'''
+
+[[dependencies.rabenfels]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.rabenfels]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
